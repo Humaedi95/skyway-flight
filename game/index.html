@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skyway Flight — a little flight game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: #0b1c33;
+  }
+  #game {
+    display: block;
+    width: 100vw;
+    height: 100vh;
+    cursor: crosshair;
+    touch-action: none;
+  }
+  #fallback {
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    color: #dfe9ff;
+    font: 16px/1.5 system-ui, sans-serif;
+    text-align: center;
+    display: none;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="480"></canvas>
+<div id="fallback">Skyway Flight needs a browser with JavaScript and canvas.</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
